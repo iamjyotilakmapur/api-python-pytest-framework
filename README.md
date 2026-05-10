@@ -1,26 +1,48 @@
-# API Python Pytest Framework
+# API Automation Framework (Python + Pytest)
 
-## Overview
-This project is an API testing framework built using Python and Pytest.
+## 📌 Project Overview
+This project is an API automation testing framework built using Python and Pytest.  
+It validates REST APIs by checking status codes and response data.
 
-## Tools Used
+---
+
+## ⚙️ Tech Stack
 - Python
 - Pytest
 - Requests
 - Git & GitHub
 
-## What This Project Does
+---
+
+## 🧪 What This Framework Does
 - Automates API testing
-- Validates status codes
-- Validates response data
-- Helps ensure API reliability
+- Validates HTTP status codes
+- Validates JSON response structure
+- Supports scalable test design
 
-## How to Run
-1. Install dependencies:
-   pip install -r requirements.txt
+---
 
-2. Run tests:
-   pytest
+## 📂 Project Structure
+tests/ → API test cases  
+utils/ → helper functions  
+config/ → configuration files  
+conftest.py → pytest configuration  
 
-## Author
+---
+
+## ▶️ How to Run Tests
+Install dependencies:
+pip install -r requirements.txt
+
+Run tests:
+pytest -v
+
+---
+
+## 📊 Reporting
+Supports HTML reports (pytest-html plugin)
+
+---
+
+## 👩‍💻 Author
 Jyoti L
