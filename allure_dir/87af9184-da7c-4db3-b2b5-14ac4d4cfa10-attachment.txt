@@ -1,0 +1,5 @@
+[32mINFO    [0m functional_api_test.test_get_user_details_all:test_get_user_details_all.py:21 url is  : https://jsonplaceholder.typicode.com/posts
+[32mINFO    [0m functional_api_test.test_get_user_details_all:test_get_user_details_all.py:23 header is  : {'Content-Type': 'application/json'}
+[32mINFO    [0m functional_api_test.test_get_user_details_all:test_get_user_details_all.py:32 response is  : <Response [200]>
+[32mINFO    [0m functional_api_test.test_get_user_details_all:test_get_user_details_all.py:33 status code is  : 200
+[32mINFO    [0m functional_api_test.test_get_user_details_all:test_get_user_details_all.py:40 Test Passed Successfully

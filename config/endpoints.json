@@ -1,0 +1,11 @@
+{
+    "uat": {
+        "base_url": "https://jsonplaceholder-uat.typicode.com"
+    },
+    "prod": {
+        "base_url": "https://jsonplaceholder.typicode.com"
+    },
+    "environment": {
+        "env": "prod"
+    }
+}

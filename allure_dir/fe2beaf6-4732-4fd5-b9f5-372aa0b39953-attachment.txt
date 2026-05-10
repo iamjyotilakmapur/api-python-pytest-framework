@@ -1,0 +1,4 @@
+[32mINFO    [0m root:test_get_user_details_all.py:22 url is  : https://jsonplaceholder.typicode.com/posts
+[32mINFO    [0m root:test_get_user_details_all.py:24 header is  : {'Content-Type': 'application/json'}
+[32mINFO    [0m root:test_get_user_details_all.py:30 response is  : <Response [200]>
+[32mINFO    [0m root:test_get_user_details_all.py:31 status code is  : 200
